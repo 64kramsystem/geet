@@ -30,6 +30,7 @@ jobs:
           fetch-depth: ${{ env.REPO_FETCH_DEPTH }}
       - uses: ruby/setup-ruby@v1
         with:
+          ruby-version: '4.0.5'
           bundler-cache: true
       - name: Sorbet
         run: bundle exec srb typecheck
