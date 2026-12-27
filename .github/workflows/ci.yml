@@ -10,7 +10,7 @@ jobs:
       GH_TOKEN: foo
     strategy:
       matrix:
-        ruby-version: [head, 4.0, 3.4, 3.3]
+        ruby-version: [head, '4.0', '3.4', '3.3']
       fail-fast: false
     continue-on-error: ${{ endsWith(matrix['ruby-version'], 'head') }}
     steps:
